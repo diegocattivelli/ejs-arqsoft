@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",           // Donde está tu código .ts
+    "outDir": "./dist",          // Donde se generará el .js [cite: 12]
+    "module": "nodenext",
+    "target": "esnext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "verbatimModuleSyntax": true, // Mantenlo, pero lee la nota abajo
+    "skipLibCheck": true,
+    "esModuleInterop": true
+  }
+}
